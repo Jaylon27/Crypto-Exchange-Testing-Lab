@@ -1,0 +1,32 @@
+---
+alwaysApply: true
+---
+Testing Strategy
+
+This project demonstrates QA testing practices used in fintech platforms.
+
+Test Types:
+
+Functional Testing
+Verify expected responses from API endpoints.
+
+Regression Testing
+Ensure previously working endpoints remain functional.
+
+Negative Testing
+Test invalid symbols and malformed requests.
+
+Schema Validation
+Ensure response structure matches expected fields.
+
+Performance Validation
+Verify API response time does not exceed threshold.
+
+Tools Used:
+
+Python
+Pytest
+Requests
+pytest-html
+GitHub Actions
+Postman (optional manual validation)

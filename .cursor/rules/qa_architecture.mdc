@@ -1,0 +1,39 @@
+---
+alwaysApply: true
+---
+
+Project: Crypto Exchange Testing Lab
+
+Purpose:
+Simulate how QA engineers test cryptocurrency exchange APIs using automated testing frameworks.
+
+Architecture Components:
+
+API Client
+Reusable Python module that interacts with exchange endpoints.
+
+Test Suites
+Pytest test suites validating functionality and edge cases.
+
+Test Data
+JSON data used for parameterized tests.
+
+Test Reporting
+pytest-html reports stored in /reports.
+
+CI/CD
+GitHub Actions pipeline executing automated tests on each commit.
+
+Testing Strategy:
+
+Functional Testing
+Verify valid responses for supported endpoints.
+
+Regression Testing
+Ensure core endpoints remain stable.
+
+Negative Testing
+Validate behavior for invalid symbols and bad inputs.
+
+Performance Checks
+Ensure response times are reasonable.

@@ -1,0 +1,46 @@
+{
+  "valid_symbols": [
+    "BTCUSDT",
+    "ETHUSDT",
+    "BNBUSDT",
+    "SOLUSDT",
+    "XRPUSDT"
+  ],
+  "invalid_symbols": [
+    "INVALIDCOIN",
+    "ZZZZZZZ",
+    "123456",
+    "",
+    "BTC-USDT"
+  ],
+  "order_book_limits": [5, 10, 20, 50, 100],
+  "trade_limits": [1, 5, 10, 50],
+  "performance_threshold_ms": 2000,
+  "ticker_price_schema": {
+    "required_fields": ["symbol", "price"],
+    "field_types": {
+      "symbol": "str",
+      "price": "str"
+    }
+  },
+  "order_book_schema": {
+    "required_fields": ["lastUpdateId", "bids", "asks"],
+    "field_types": {
+      "lastUpdateId": "int",
+      "bids": "list",
+      "asks": "list"
+    }
+  },
+  "trade_schema": {
+    "required_fields": ["id", "price", "qty", "quoteQty", "time", "isBuyerMaker", "isBestMatch"],
+    "field_types": {
+      "id": "int",
+      "price": "str",
+      "qty": "str",
+      "quoteQty": "str",
+      "time": "int",
+      "isBuyerMaker": "bool",
+      "isBestMatch": "bool"
+    }
+  }
+}
